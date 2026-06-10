@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Successful</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            font-family: Arial;
+        }
+        button{
+            background: #222;
+            color: white;
+            border-radius: 10px;
+            border: none;
+            padding: 10px;
+        }
+        button:hover{
+            background-color: #ff6600;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Order Placed Successfully!</h1>
+    <h3>Thank You for Shopping with ShopEasy</h3>
+    <button onclick="goHome()">Continue Shopping</button>
+    <script>
+        function goHome() {
+            localStorage.removeItem("cart");
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Cart</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: black;
+            color: white;
+            padding: 10px;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        .card {
+            padding: 40px;
+        }
+
+        h2,
+        .btn {
+            padding: 10px;
+        }
+
+        button {
+            background-color: #222;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff6600;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Shopping Cart</h1>
+    <div class="card">
+        <div id="cartItems"></div>
+        <h2 id="total"></h2>
+        <div class="btn"><button onclick="buyNow()">Buy Now</button></div>
+    </div>
+    <script>
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        const cartItems = document.getElementById("cartItems");
+        let total = 0;
+        cart.forEach(item => {
+            total += Number(item.price.replace(/[₹,]/g, ""));
+            cartItems.innerHTML += `
+        <div style="border:1px solid #ddd;padding:10px;margin:10px;">
+            <img src="${item.image}" width="100">
+            <h3>${item.name}</h3>
+            <p>${item.price}</p>
+        </div>
+    `;
+        });
+        document.getElementById("total").innerText =
+            "Total: ₹" + total.toLocaleString();
+        function buyNow() {
+            alert("Proceeding to Checkout...");
+            window.location.href = "checkout.html";
+        }
+    </script>
+</body>
+
+</html>

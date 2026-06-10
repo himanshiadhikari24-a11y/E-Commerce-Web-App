@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Web Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>ShopEasy</h2>
+        <div class="items">
+            <a href="">Home</a>
+            <a href="">Products</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </div>
+        <div class="conatiner">
+            <button class="cart" onclick="openCart()">
+                Cart: <span id="count">0</span>
+            </button>
+        </div>
+    </nav>
+    <section class="hero">
+        <h1>Welcome to ShopEasy</h1>
+    </section>
+    <div class="products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/27503500/pexels-photo-27503500.png?cs=srgb&dl=pexels-jose-martin-segura-benites-1422456152-27503500.jpg&fm=jpg">
+                <div class="card-content">
+                    <h3>Shoes</h3>
+                    <p class="price">₹2,499</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/713691/01/mod01/fnd/IND/fmt/png/Scuderia-Ferrari-LMH-Replica-Men's-Crew-Neck-T-shirt">
+                <div class="card-content">
+                    <h3>T-Shirt</h3>
+                    <p class="price">₹799</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D">
+                <div class="card-content">
+                    <h3>Headphones</h3>
+                    <p class="price">₹1,999</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://img.freepik.com/premium-photo/fullscreen-smart-phone-design_92152-15099.jpg">
+                <div class="card-content">
+                    <h3>Smartphone</h3>
+                    <p class="price">₹19,499</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
